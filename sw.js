@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='snow-words-pwa-v1';
+const CACHE='snow-words-pwa-v2';
 const BASE=new URL('./',self.location.href);
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
